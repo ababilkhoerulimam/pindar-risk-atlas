@@ -221,3 +221,6 @@ __marimo__/
 
 # Local session tracking
 PROJECT_STATE.md
+
+# Data acquired from upstream sources
+/data/raw_acquired/
